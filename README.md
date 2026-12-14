@@ -6,6 +6,10 @@ A local research digest with a history. Every card has a source, a baseline, a w
 
 [Read Daily Essence online](https://automorphic-research.github.io/daily-essence/) · [Interactive FOMC timeline](https://automorphic-research.github.io/daily-essence/fomc.html) · [Automorphic Research](https://github.com/automorphic-research)
 
+## Issue 001 · 加息在前，CPI 在后
+
+[Read online](https://automorphic-research.github.io/daily-essence/001.html) · [Source edition](issues/2026-12-14.md) · December 14, 2026. A curated Chinese-language issue with primary sources, separate from the offline fixtures. Original issue text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material is excluded.
+
 ## When could you cite the minutes?
 
 Open [the interactive timeline](sample/fomc.html) locally in a browser. Select a publication time to reveal the sources available under a release-time-only rule. Rebuild with `python -B replay.py`. GitHub's file viewer displays the HTML source.
