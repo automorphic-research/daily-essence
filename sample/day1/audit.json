@@ -1,0 +1,66 @@
+{
+  "cutoff": "2026-12-14T12:00:00+00:00",
+  "cards": [
+    {
+      "section": "paper",
+      "id": "Paper A",
+      "version": 1,
+      "fact": "A gross effect is reported.",
+      "limit": "Net effect unknown.",
+      "test": "A nonpositive net estimate defeats persistence.",
+      "source": "fixture://archive/1",
+      "locator": "Table 1",
+      "baseline": "No change",
+      "published": "2026-12-14T10:00:00Z",
+      "seen": "2026-12-14T10:30:00Z",
+      "reviewed": "2026-12-14T11:00:00Z",
+      "author": "Writer",
+      "reviewer": "Editor",
+      "due": "2026-12-16T12:00:00Z",
+      "hash": "a081e198da67edc16ed51ff787124ddeb050d86463684273e00b946ffd0cb86a"
+    },
+    {
+      "section": "event",
+      "id": "Event B",
+      "version": 1,
+      "fact": "A release was postponed.",
+      "limit": "Delay may be administrative.",
+      "test": "An on-time publication contradicts the notice.",
+      "source": "fixture://archive/2",
+      "locator": "Table 1",
+      "baseline": "No change",
+      "published": "2026-12-14T10:00:00Z",
+      "seen": "2026-12-14T10:30:00Z",
+      "reviewed": "2026-12-14T11:00:00Z",
+      "author": "Writer",
+      "reviewer": "Editor",
+      "due": "2026-12-16T12:00:00Z",
+      "hash": "442aa9cb70485d1847de73c799063c8fd0303cab14b67d445691ac564b302359"
+    },
+    {
+      "section": "watch",
+      "id": "Series C",
+      "version": 1,
+      "fact": "First vintage unchanged.",
+      "limit": "Historical values can change.",
+      "test": "Compare against the next release.",
+      "source": "fixture://archive/3",
+      "locator": "Table 1",
+      "baseline": "No change",
+      "published": "2026-12-14T10:00:00Z",
+      "seen": "2026-12-14T10:30:00Z",
+      "reviewed": "2026-12-14T11:00:00Z",
+      "author": "Writer",
+      "reviewer": "Editor",
+      "due": "2026-12-16T12:00:00Z",
+      "hash": "0ef62784d287558dc4fd52ab5a4790c70c6ee4c01eaba0e8358c2045a3b5a028"
+    }
+  ],
+  "held": [
+    [
+      "Paper A",
+      2,
+      "Not reviewed by cutoff"
+    ]
+  ]
+}
