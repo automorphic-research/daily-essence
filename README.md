@@ -2,7 +2,15 @@
 
 A local research digest with a history. Every card has a source, a baseline, a way to challenge the claim and a date to revisit it.
 
-**Offline prototype. All examples are fictional.** Python 3.10+, standard library only.
+**Offline prototype.** Python 3.10+, standard library only. The digest uses synthetic data. A separate retrospective demonstrates how official release dates differ from meeting dates.
+
+## When could you cite the minutes?
+
+Open [the interactive timeline](sample/fomc.html) locally in a browser. Select a publication time to reveal the sources available under a release-time-only rule. Rebuild with `python -B replay.py`. GitHub's file viewer displays the HTML source.
+
+The [September decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm) and [minutes release](https://www.federalreserve.gov/newsevents/pressreleases/monetary20241009a.htm) came 21 days apart. The [November decision](https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm) shows why the local UTC offset matters. The dates were checked against the release headers on 2026-12-14. This is a curated retrospective, not a contemporaneous issue. The HTML contains the entire timeline. Visibility controls are explanatory only. No historical arrival time or independent review is asserted.
+
+## Synthetic pilot
 
 ```sh
 python -B -m unittest -v
@@ -20,4 +28,4 @@ Use close_case in digest.py with an exported card, observed timestamp, supported
 
 This pilot accepts fixture references only. It does not authenticate identities, establish source truth, detect a maliciously recomputed hash, or provide an atomic multi-user store. Review licensing, source verification and reader-facing corrections before live use. No mailing list, billing or recommendations.
 
-Code and synthetic fixtures are MIT licensed. No third-party content is included.
+Code and synthetic fixtures are MIT licensed. The retrospective contains original editorial notes and links. External documents remain subject to their respective terms.

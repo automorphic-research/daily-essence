@@ -1,0 +1,23 @@
+[
+  {
+    "published": "2024-09-18T14:00:00-04:00",
+    "title": "利率決議",
+    "fact": "聯邦基金利率目標區間下調 50 個基點，至 4.75%–5.00%。聲明也記錄了 Bowman 的反對票。",
+    "locator": "決議段與末段投票紀錄",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm"
+  },
+  {
+    "published": "2024-10-09T14:00:00-04:00",
+    "title": "九月會議紀要發布",
+    "fact": "9 月 17–18 日會議的紀要在今天公布。檔名中的 9 月 18 日是會議日期，不能用來判斷這份文件何時公開。",
+    "locator": "新聞稿首段及發布時間",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241009a.htm"
+  },
+  {
+    "published": "2024-11-07T14:00:00-05:00",
+    "title": "下一次利率決議",
+    "fact": "目標區間再下調 25 個基點，至 4.50%–4.75%。兩次均在美東下午兩點發布，換算為 UTC 卻相差一小時。",
+    "locator": "決議段與發布時間",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm"
+  }
+]
