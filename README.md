@@ -4,6 +4,8 @@ A local research digest with a history. Every card has a source, a baseline, a w
 
 **Offline prototype.** Python 3.10+, standard library only. The digest uses synthetic data. A separate retrospective demonstrates how official release dates differ from meeting dates.
 
+[Read Daily Essence online](https://automorphic-research.github.io/daily-essence/) · [Interactive FOMC timeline](https://automorphic-research.github.io/daily-essence/fomc.html) · [Automorphic Research](https://github.com/automorphic-research)
+
 ## When could you cite the minutes?
 
 Open [the interactive timeline](sample/fomc.html) locally in a browser. Select a publication time to reveal the sources available under a release-time-only rule. Rebuild with `python -B replay.py`. GitHub's file viewer displays the HTML source.
