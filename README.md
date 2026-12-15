@@ -6,6 +6,12 @@ A local research digest with a history. Every card has a source, a baseline, a w
 
 [Read Daily Essence online](https://automorphic-research.github.io/daily-essence/) · [Interactive FOMC timeline](https://automorphic-research.github.io/daily-essence/fomc.html) · [Automorphic Research](https://github.com/automorphic-research)
 
+## Issue 002 · One month, three payroll estimates
+
+September 2026 US payroll growth went from +29,000 to +60,000 to +3,000. Would your screen have picked the same month each time? [Try the interactive cutoff](https://automorphic-research.github.io/daily-essence/002.html) · [Download CSV](examples/payroll-vintages.csv) · [Read the evidence](issues/2026-12-15.md)
+
+Related tools · [Check timestamp ambiguity](https://github.com/automorphic-research/pit-spine-us) · [Inspect comparative SEC filings](https://github.com/automorphic-research/accounting-revisions-us)
+
 ## Issue 001 · 加息在前，CPI 在后
 
 [Read online](https://automorphic-research.github.io/daily-essence/001.html) · [Source edition](issues/2026-12-14.md) · December 14, 2026. A curated Chinese-language issue with primary sources, separate from the offline fixtures. Original issue text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material is excluded.
