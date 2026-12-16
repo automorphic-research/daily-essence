@@ -1,5 +1,9 @@
 # Daily Essence · 每日精华
 
+![Can you tell which way sales moved?](cover.png)
+
+[Try the confidence interval calculator](https://automorphic-research.github.io/daily-essence/003.html) · [Issue 003](issues/2026-12-16.md)
+
 A local research digest with a history. Every card has a source, a baseline, a way to challenge the claim and a date to revisit it.
 
 **Offline prototype.** Python 3.10+, standard library only. The digest uses synthetic data. A separate retrospective demonstrates how official release dates differ from meeting dates.
