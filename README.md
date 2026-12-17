@@ -1,5 +1,7 @@
 # Daily Essence · 每日精华
 
+[Issue 004 · November retail sales](https://automorphic-research.github.io/daily-essence/004.html) · [Source edition](issues/2026-12-17.md) · [Replay vintages with Macro Clock](https://github.com/automorphic-research/macro-clock-us)
+
 ![Can you tell which way sales moved?](cover.png)
 
 [Try the confidence interval calculator](https://automorphic-research.github.io/daily-essence/003.html) · [Issue 003](issues/2026-12-16.md)
