@@ -1,0 +1,50 @@
+name: "002 一分钟公开自测 / Vintage check"
+description: "第 002 期非农修订：写下两问的答案、第一处没看懂的地方，以及希望下一条核对的序列。所有内容公开可见。"
+title: "002 vintage check"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢花一分钟试一下第 002 期。这是公开 Issue，**请不要填写姓名、邮箱、客户数据或任何专有数据**。不要求收藏或留联系方式。
+        页面：https://automorphic-research.github.io/daily-essence/002.html
+  - type: dropdown
+    id: threshold_5
+    attributes:
+      label: "1）门槛保持在 5 万（新增岗位严格超过 5 万）时，哪次发布的数字符合条件？"
+      options:
+        - "10 月 2 日"
+        - "11 月 6 日"
+        - "12 月 4 日"
+        - "都不符合"
+        - "不确定 / 没找到入口"
+    validations:
+      required: true
+  - type: input
+    id: threshold_6
+    attributes:
+      label: "2）把门槛调到 6 万后，结果有什么变化？"
+      placeholder: "例如：哪次入选或落选，或仍然不确定"
+    validations:
+      required: true
+  - type: textarea
+    id: first_obstacle
+    attributes:
+      label: "第一处没看懂的地方（卡住时请写原话）"
+      description: "没有卡住可以写“没有卡住”。"
+      placeholder: "我在……那里不确定……"
+    validations:
+      required: false
+  - type: input
+    id: requested_series
+    attributes:
+      label: "完成后：下一条希望核对哪条数据序列？（可选）"
+      placeholder: "例如：某条就业、通胀或零售序列"
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_ack
+    attributes:
+      label: "公开确认"
+      options:
+        - label: "我知道这是公开 Issue，内容所有人可见，且未包含个人信息或专有数据。"
+          required: true

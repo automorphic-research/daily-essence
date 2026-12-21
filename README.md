@@ -1,5 +1,7 @@
 # Daily Essence · 每日精华
 
+**One-minute public check:** [Try Issue 002](https://automorphic-research.github.io/daily-essence/002.html) · [Share your answer and first confusing step in a public issue](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml&title=002%20vintage%20check) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
+
 [Issue 004 · November retail sales](https://automorphic-research.github.io/daily-essence/004.html) · [Source edition](issues/2026-12-17.md) · [Replay vintages with Macro Clock](https://github.com/automorphic-research/macro-clock-us)
 
 ![Can you tell which way sales moved?](cover.png)
