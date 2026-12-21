@@ -2,6 +2,11 @@
 
 **One-minute public check:** [Try Issue 002](https://automorphic-research.github.io/daily-essence/002.html) · [Share your answer and first confusing step in a public issue](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml&title=002%20vintage%20check) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
 
+- [008 · 两次会议都出现了加息 25 个基点，哪次是委员会决定？](issues/2026-12-21.md) · [网页版](https://automorphic-research.github.io/daily-essence/008.html)
+- [007 · 实际时薪环比涨了，同比为何还在跌？](issues/2026-12-20.md) · [网页版](https://automorphic-research.github.io/daily-essence/007.html)
+- [006 · 汽油跌了 8.6%，为什么整体 CPI 只跌 0.1%？](issues/2026-12-19.md) · [网页版](https://automorphic-research.github.io/daily-essence/006.html)
+- [005 · 非农少了六千，失业人数就多了六千吗？](issues/2026-12-18.md) · [网页版](https://automorphic-research.github.io/daily-essence/005.html)
+
 [Issue 004 · November retail sales](https://automorphic-research.github.io/daily-essence/004.html) · [Source edition](issues/2026-12-17.md) · [Replay vintages with Macro Clock](https://github.com/automorphic-research/macro-clock-us)
 
 ![Can you tell which way sales moved?](cover.png)
