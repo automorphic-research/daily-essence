@@ -2,6 +2,7 @@
 
 **One-minute public check:** [Try Issue 009](https://automorphic-research.github.io/daily-essence/009.html) · [Share a correction](https://github.com/automorphic-research/daily-essence/issues) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
 
+- [010 · 年化收益少了，夏普比率为什么反而更高？](issues/2026-12-24.md) · [网页版](https://automorphic-research.github.io/daily-essence/010.html) · [PDF](https://automorphic-research.github.io/daily-essence/010.pdf)
 - [009 · 账户涨了，交易帮了忙吗？](issues/2026-12-23.md) · [网页版](https://automorphic-research.github.io/daily-essence/009.html) · [PDF](https://automorphic-research.github.io/daily-essence/009.pdf)
 - [008 · 两次会议都出现了加息 25 个基点，哪次是委员会决定？](issues/2026-12-21.md) · [网页版](https://automorphic-research.github.io/daily-essence/008.html)
 - [007 · 实际时薪环比涨了，同比为何还在跌？](issues/2026-12-20.md) · [网页版](https://automorphic-research.github.io/daily-essence/007.html)
