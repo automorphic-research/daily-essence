@@ -1,7 +1,8 @@
 # Daily Essence · 每日精华
 
-**One-minute public check:** [Try Issue 002](https://automorphic-research.github.io/daily-essence/002.html) · [Share your answer and first confusing step in a public issue](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml&title=002%20vintage%20check) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
+**One-minute public check:** [Try Issue 009](https://automorphic-research.github.io/daily-essence/009.html) · [Share a correction](https://github.com/automorphic-research/daily-essence/issues) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
 
+- [009 · 账户涨了，交易帮了忙吗？](issues/2026-12-23.md) · [网页版](https://automorphic-research.github.io/daily-essence/009.html) · [PDF](https://automorphic-research.github.io/daily-essence/009.pdf)
 - [008 · 两次会议都出现了加息 25 个基点，哪次是委员会决定？](issues/2026-12-21.md) · [网页版](https://automorphic-research.github.io/daily-essence/008.html)
 - [007 · 实际时薪环比涨了，同比为何还在跌？](issues/2026-12-20.md) · [网页版](https://automorphic-research.github.io/daily-essence/007.html)
 - [006 · 汽油跌了 8.6%，为什么整体 CPI 只跌 0.1%？](issues/2026-12-19.md) · [网页版](https://automorphic-research.github.io/daily-essence/006.html)
