@@ -1,0 +1,21 @@
+name: "009 reading correction"
+description: "Check a claim or calculation in the simulated account comparison."
+title: "009 reading correction"
+body:
+  - type: markdown
+    attributes:
+      value: "009 · 账户涨了，交易帮了忙吗？ https://automorphic-research.github.io/daily-essence/009.html — use public or synthetic inputs only."
+  - type: textarea
+    id: comparison
+    attributes:
+      label: "Public input, expected output and observed output (include units)"
+      description: "Give the URL, passage, baseline and units (accounts, percent or percentage points). If blocked, quote the first confusing step."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public_ack
+    attributes:
+      label: "公开确认"
+      options:
+        - label: "我知道这是公开 Issue，内容所有人可见，且未包含个人信息或专有数据。"
+          required: true

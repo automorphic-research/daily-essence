@@ -1,6 +1,17 @@
 # Daily Essence · 每日精华
 
-**One-minute public check:** [Try Issue 009](https://automorphic-research.github.io/daily-essence/009.html) · [Share a correction](https://github.com/automorphic-research/daily-essence/issues) · [RSS feed](https://automorphic-research.github.io/daily-essence/feed.xml)
+## 002 · [9 月非农新增多少？三个答案都曾正确](issues/2026-12-15.md)
+[Open Issue 002](https://automorphic-research.github.io/daily-essence/002.html) or inspect the [BLS release table](examples/payroll-vintages.csv). For September 2026, take the latest row published at or before 2026-11-06T13:30:00Z. Its 60,000 jobs clear a strict 50,000 cutoff (one match) and equal 60,000 (zero matches above it). Publication time does not establish receipt time.
+
+The page uses units of 10,000 jobs (5 and 6). The CSV uses jobs. Across the three releases, only November 6 clears 50,000. None clears 60,000. A different selection from the same rows under these rules would contradict this result. The 50,000 threshold was chosen after the fact. The historical investment comparison cannot estimate payroll revision probabilities. No trading test was performed.
+
+[Report a discrepancy for 002](https://github.com/automorphic-research/daily-essence/issues/new?template=vintage-check.yml)
+
+## Read [009 · 账户涨了，交易帮了忙吗？](issues/2026-12-23.md)
+
+[Read online](https://automorphic-research.github.io/daily-essence/009.html) · [Correct 009](https://github.com/automorphic-research/daily-essence/issues/new?template=reading-009.yml) · [RSS](https://automorphic-research.github.io/daily-essence/feed.xml)
+
+## Archive
 
 - [011 · 每日精華 · 2026-12-28](issues/2026-12-28.md) · [網頁版](https://automorphic-research.github.io/daily-essence/011.html)
 - [010 · 年化收益少了，夏普比率为什么反而更高？](issues/2026-12-24.md) · [网页版](https://automorphic-research.github.io/daily-essence/010.html) · [PDF](https://automorphic-research.github.io/daily-essence/010.pdf)
@@ -21,10 +32,6 @@ A local research digest with a history. Every card has a source, a baseline, a w
 **Offline prototype.** Python 3.10+, standard library only. The digest uses synthetic data. A separate retrospective demonstrates how official release dates differ from meeting dates.
 
 [Read Daily Essence online](https://automorphic-research.github.io/daily-essence/) · [Interactive FOMC timeline](https://automorphic-research.github.io/daily-essence/fomc.html) · [Automorphic Research](https://github.com/automorphic-research)
-
-## Issue 002 · One month, three payroll estimates
-
-September 2026 US payroll growth went from +29,000 to +60,000 to +3,000. Would your screen have picked the same month each time? [Try the interactive cutoff](https://automorphic-research.github.io/daily-essence/002.html) · [Download CSV](examples/payroll-vintages.csv) · [Read the evidence](issues/2026-12-15.md)
 
 Related tools · [Check timestamp ambiguity](https://github.com/automorphic-research/pit-spine-us) · [Inspect comparative SEC filings](https://github.com/automorphic-research/accounting-revisions-us)
 
