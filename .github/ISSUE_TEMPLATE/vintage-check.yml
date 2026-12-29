@@ -7,6 +7,13 @@ body:
       value: |
         感谢花一分钟试一下第 002 期。这是公开 Issue，**请不要填写姓名、邮箱、客户数据或任何专有数据**。不要求收藏或留联系方式。
         页面：https://automorphic-research.github.io/daily-essence/002.html
+  - type: textarea
+    id: comparison
+    attributes:
+      label: "Public input, expected output and observed output (include units)"
+      description: "Give the URL, UTC cutoff and threshold (page units of 10,000 jobs or CSV jobs). If blocked, quote the first confusing step."
+    validations:
+      required: true
   - type: dropdown
     id: threshold_5
     attributes:
