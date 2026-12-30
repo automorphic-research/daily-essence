@@ -13,6 +13,7 @@ The page uses units of 10,000 jobs (5 and 6). The CSV uses jobs. Across the thre
 
 ## Archive
 
+- [012 · 每日精華 · 2026-12-30](issues/2026-12-30.md) · [網頁版](https://automorphic-research.github.io/daily-essence/012.html)
 - [011 · 每日精華 · 2026-12-28](issues/2026-12-28.md) · [網頁版](https://automorphic-research.github.io/daily-essence/011.html)
 - [010 · 年化收益少了，夏普比率为什么反而更高？](issues/2026-12-24.md) · [网页版](https://automorphic-research.github.io/daily-essence/010.html) · [PDF](https://automorphic-research.github.io/daily-essence/010.pdf)
 - [009 · 账户涨了，交易帮了忙吗？](issues/2026-12-23.md) · [网页版](https://automorphic-research.github.io/daily-essence/009.html) · [PDF](https://automorphic-research.github.io/daily-essence/009.pdf)
